@@ -1,7 +1,4 @@
-outputs/runs/
-outputs/weights/*_fp32.onnx
-outputs/weights/*_best.onnx
-outputs/weights/*_prep.onnx
-outputs/weights/yolov8s_img960_ep50_best.pt
-
-outputs/weights/
+﻿outputs/runs/
+outputs/weights/*
+!outputs/weights/readme.md
+!outputs/weights/README.md
