@@ -1,4 +1,3 @@
 ﻿outputs/runs/
 outputs/weights/*
 !outputs/weights/readme.md
-!outputs/weights/README.md
