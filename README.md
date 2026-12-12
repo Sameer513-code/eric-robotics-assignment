@@ -176,6 +176,8 @@ Comparison across all three models from **FP32 PyTorch** (left) to **FP32 ONNX**
 
 ## 6. Setup & Reproduction
 
+> **Pretrained & Quantized Weights:** Download all `.pt` and `.onnx` checkpoints from the [GitHub Releases (`v1.0-weights`)](https://github.com/Sameer513-code/eric-robotics-assignment/releases/tag/v1.0-weights) page and place them in `outputs/weights/`.
+
 ```bash
 # 1. Install dependencies
 pip install ultralytics huggingface_hub pandas pyarrow pyyaml opencv-python-headless onnx onnxruntime-gpu
