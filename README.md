@@ -30,7 +30,7 @@ An end-to-end monocular perception pipeline for autonomous mobile robots that de
 Experiments are conducted on the calibrated robotics navigation dataset (`Aryan006/cone-distance-v1`), combining multi-sensor autonomous driving frames (Argoverse 2, nuScenes) with negative urban background frames (including BDD100K/background scenes with empty label files to suppress false positives):
 
 * **Split Breakdown:** `5,228` training images (`2,663` negative background frames) and `1,815` validation images (`1,329` negative background frames), split strictly by scene to prevent data leakage.
-* **Native Image Resolution:** `1550 × 2048` pixels across `16` calibrated camera sensors (`calib/<sensor_id>.yaml`), each providing intrinsic matrix $K$, vertical mounting height $h_{\text{cam}}$, extrinsics $R_{\text{ego\_from\_cam}}$, and radial distortion coefficients $[k_1, k_2, k_3]$.
+* **Native Image Resolution:** `1550 × 2048` pixels across `16` calibrated camera sensors (`calib/<sensor_id>.yaml`), each providing intrinsic matrix $K$, vertical mounting height $h_{\text{cam}}$, extrinsics $R_{\text{ego-from-cam}}$, and radial distortion coefficients $[k_1, k_2, k_3]$.
 * **Canonical Class Priors (`class_priors.yaml`):**
 * `cone`: $H_{\text{real}} = 0.9705\text{ m}$ ($\sigma = 0.2363\text{ m}$)
 * `barrier`: $H_{\text{real}} = 1.0437\text{ m}$ ($\sigma = 0.1236\text{ m}$)
