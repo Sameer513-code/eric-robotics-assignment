@@ -1,0 +1,9 @@
+method,distance_bin,n_total,n_valid,coverage_pct,MAE_m,Median_AE_m,MRE_pct
+Method A: Height Pinhole,0-10m,103,103,100.0,1.102,0.948,15.01
+Method A: Height Pinhole,10-20m,357,357,100.0,3.031,2.779,17.66
+Method A: Height Pinhole,20-40m,312,312,100.0,4.894,2.979,17.13
+Method A: Height Pinhole,40+m,353,353,100.0,15.577,14.447,20.75
+Method B: Ground-Plane,0-10m,103,103,100.0,0.927,1.123,12.6
+Method B: Ground-Plane,10-20m,357,347,97.2,3.655,3.474,20.98
+Method B: Ground-Plane,20-40m,312,298,95.51,6.963,4.126,23.8
+Method B: Ground-Plane,40+m,353,317,89.8,11.215,8.778,17.71

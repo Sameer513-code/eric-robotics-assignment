@@ -1,0 +1,11 @@
+method,class,n_total,n_valid,coverage_pct,MAE_m,Median_AE_m,MRE_pct
+Method A: Height Pinhole,ALL_CLASSES,1125,1125,100.0,7.308,3.484,18.24
+Method A: Height Pinhole,cone,284,284,100.0,6.292,5.083,24.48
+Method A: Height Pinhole,barrier,494,494,100.0,3.056,1.803,14.42
+Method A: Height Pinhole,stop_sign,60,60,100.0,31.551,47.935,39.28
+Method A: Height Pinhole,barrel,287,287,100.0,10.565,10.056,14.23
+Method B: Ground-Plane,ALL_CLASSES,1125,1065,94.67,6.567,4.6,19.98
+Method B: Ground-Plane,cone,284,284,100.0,5.809,5.5,23.57
+Method B: Ground-Plane,barrier,494,494,100.0,5.909,1.779,22.68
+Method B: Ground-Plane,stop_sign,60,0,0.0,,,
+Method B: Ground-Plane,barrel,287,287,100.0,8.451,5.807,11.8
